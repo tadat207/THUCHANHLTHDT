@@ -1,6 +1,6 @@
 
 
-public class SACH {
+abstract  class SACH implements IThanhTien {
     protected String masach;
     protected String ngaynhap;
     protected double dongia;
@@ -14,6 +14,7 @@ public class SACH {
         this.soluong=soluong;
         this.nhaxuatban=nhaxuatban;
     }
+
 
     public void in(){
         System.out.println("Ma sach : "+masach);

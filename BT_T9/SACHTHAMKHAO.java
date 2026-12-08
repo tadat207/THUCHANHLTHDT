@@ -6,9 +6,11 @@ public class SACHTHAMKHAO extends SACH {
             super(masach,ngaynhap,dongia,soluong,nhaxuatban);
             this.thue=thue;
         }
-        public double thanhtien(){
+        @Override
+        public double tinhthanhtien(){
             return soluong*dongia+thue;
         }
+        @Override
         public void in(){
             super.in();
             System.out.println("Thue : "+thue);

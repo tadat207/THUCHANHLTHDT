@@ -6,12 +6,14 @@ public class SACHGIAOKHOA extends SACH {
         super(masach,ngaynhap,dongia,soluong,nhaxuatban);
         this.tinhtrang=tinhtrang;
     }
-    public double thanhtien(){
+    @Override
+    public double tinhthanhtien(){
         if(tinhtrang.equalsIgnoreCase("moi"))
             return soluong*dongia;
         else
             return soluong*dongia*0.5;
     }
+    @Override
     public void in(){
         super.in();
         System.out.println("tinh trang : "+tinhtrang);
